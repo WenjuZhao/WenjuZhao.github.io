@@ -54,7 +54,7 @@ His research focuses on efficient AI acceleration, particularly on the co-design
 *The International Symposium on Microarchitecture (CCF-A Conference, Top Tier Conference in Computer Architecture)*
 - **[DAC 2026] FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference**<br>
 **<u>Wenju Zhao</u>**, Jianhui Yue, Pengcheng Yao, Yujia Cui, Qinggang Wang, Yufei Sun, Jiaqi Zhai, Hai Jin, and Xiaofei Liao<br>
-*The Chips to Systems Conference (CCF-A Conference, Top Tier Conference in EDA)*
+*The Design Automation Conference (CCF-A Conference, Top Tier Conference in EDA)*
 - **[HPCA 2025] MeHyper: Accelerating Hypergraph Neural Networks by Exploring Implicit Dataflows**<br>
 **<u>Wenju Zhao</u>**, Pengcheng Yao, Dan Chen, Long Zheng, Xiaofei Liao, Qinggang Wang, Shaobo Ma, Yu Li, Haifeng Liu, Wenjing Xiao, Yufei Sun, Bing Zhu, Hai Jin, and Jingling Xue<br>
 *The International Symposium on High-Performance Computer Architecture (CCF-A Conference, Top Tier Conference in Computer Architecture)*
@@ -71,15 +71,18 @@ His research focuses on efficient AI acceleration, particularly on the co-design
 - **[PPoPP 2027] EvoCG: Self-Evolving Precision Control for Faster Conjugate Gradient**<br>
 Jiaqi Zhai, Haozhi Han, Kaiyi Huang, **Wenju Zhao**, Yifeng Chen, Yunquan Zhang, Ting Cao, Yunxin Liu, Hai Jin, Xuanhua Shi, and Kun Li<br>
 *The ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (CCF-A Conference, Top Tier Conference in Computer Systems)*
-- **[TACO 2027] DeGCN: Accelerating Inference for Deep Graph Convolutional Networks by Exploiting Feature Similarity**<br>
-Shunsen Lv, Jianhui Yue, Yu Zhang, Jiaqi Zhai, Jiangqiu Shen, Zhongtian Long, **Wenju Zhao**, Hai Jin, and Xiaofei Liao<br>
-*ACM Transactions on Architecture and Code Optimization (CCF-A Journal)*
+- **[arXiv 2026] Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement**<br>
+Chunlin Tian, Mingjia Fan, Feng Yu, Qingyun Zou, **Wenju Zhao**, Weng-Fai Wong, and Bingsheng He<br>
+*arXiv preprint* · [arXiv:2611.32264v1](https://arxiv.org/abs/2611.32264v1)
 - **[arXiv 2026] ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
 Zou Qingyun, Bin Gao, **Wenju Zhao**, Weng-Fai Wong, Bingsheng He, and Tulika Mitra<br>
 *arXiv preprint* · [arXiv:2610.08444v1](https://arxiv.org/abs/2610.08444v1)
 - **[arXiv 2026] From Splats to Silicon: Rethinking Computational Efficiency of 3DGS**<br>
 Minnan Pei, Qiwei Dong, Yihan Zhou, Gang Li, Yuchen Zhu, **Wenju Zhao**, Zhongtian Long, Siting Wang, Peisong Wang, and Jian Cheng<br>
 *arXiv preprint* · [arXiv:2609.06157](https://arxiv.org/abs/2609.06157)
+- **[TACO 2026] DeGCN: Accelerating Inference for Deep Graph Convolutional Networks by Exploiting Feature Similarity**<br>
+Shunsen Lv, Jianhui Yue, Yu Zhang, Jiaqi Zhai, Jiangqiu Shen, Zhongtian Long, **Wenju Zhao**, Hai Jin, and Xiaofei Liao<br>
+*ACM Transactions on Architecture and Code Optimization (CCF-A Journal)*
 - **[ICCD 2026] ReHyper: A Redundancy-Eliminated Accelerator for Dynamic Hypergraph Neural Networks**<br>
 Zhongtian Long, Mo Zou, Qiyuan Niu, **Wenju Zhao**, Yutao Fu, Jiaqi Zhai, Shunsen Lv, Zixiao Wang, Yuluo Guo, Yuanyuan Liang, Hongrui Guo, Jin Zhao, and Yu Zhang<br>
 *IEEE International Conference on Computer Design (CCF-B Conference)*
@@ -93,7 +96,7 @@ Xinyu Zhu, Qinggang Wang, **Wenju Zhao**, Bing Zhu, Runze Wang, Long Zheng, Xiao
 Jiaqi Zhai, Xuanhua Shi, **Wenju Zhao**, Kaiyi Huang, Chencheng Ye, Shunsen Lv, Zhongtian Long, Bingsheng He, and Hai Jin<br>
 *The International Symposium on Computer Architecture (CCF-A Conference, Top Tier Conference in Computer Architecture)*
 - **[SSI 2026] A High-Efficiency 3D-Stacked Accelerator for Deep Graph Neural Network Inference**<br>
-Zhongtian Long, Yu Zhang, Yutao Fu, Qiyuan Niu, Shunsen Lv, Jiaqi Zhai, **Wenju Zhao**, Yingqi Zhao, and Hai Jin<br>
+Zhongtian Long, Yu Zhang, Yutao Fu, Qiyuan Niu, Shunsen Lv, Jiaqi Zhai, **Wenju Zhao**, Yingqi Zhao, Jin Zhao, and Hai Jin<br>
 *Scientia Sinica Informationis (CCF-T1 Journal)*
 - **[TACO 2025] PRAGA: A Priority-Aware Hardware/Software Co-design for High-Throughput Graph Processing Acceleration**<br>
 Long Zheng, Bing Zhu, Pengcheng Yao, Yuhang Zhou, Chengao Pan, **Wenju Zhao**, Xiaofei Liao, Hai Jin, and Jingling Xue<br>
