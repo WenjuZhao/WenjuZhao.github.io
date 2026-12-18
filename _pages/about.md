@@ -73,7 +73,7 @@ Jiaqi Zhai, Haozhi Han, Kaiyi Huang, **Wenju Zhao**, Yifeng Chen, Yunquan Zhang,
 *The ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (CCF-A Conference, Top Tier Conference in Computer Systems)*
 - **[ICLR 2027] ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
 Qingyun Zou, Bin Gao, **Wenju Zhao**, Weng-Fai Wong, Bingsheng He, and Tulika Mitra<br>
-*The International Conference on Learning Representations (Top Tier Conference in Machine Learning)* · [arXiv:2610.08444v1](https://arxiv.org/abs/2610.08444v1)
+*The International Conference on Learning Representations (Top Tier Conference in Machine Learning)* · 
 - **[arXiv 2026] Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement**<br>
 Chunlin Tian, Mingjia Fan, Feng Yu, Qingyun Zou, **Wenju Zhao**, Weng-Fai Wong, and Bingsheng He<br>
 *arXiv preprint* · [arXiv:2611.32264v1](https://arxiv.org/abs/2611.32264v1)
