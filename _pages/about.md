@@ -71,12 +71,12 @@ His research focuses on efficient AI acceleration, particularly on the co-design
 - **[PPoPP 2027] EvoCG: Self-Evolving Precision Control for Faster Conjugate Gradient**<br>
 Jiaqi Zhai, Haozhi Han, Kaiyi Huang, **Wenju Zhao**, Yifeng Chen, Yunquan Zhang, Ting Cao, Yunxin Liu, Hai Jin, Xuanhua Shi, and Kun Li<br>
 *The ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (CCF-A Conference, Top Tier Conference in Computer Systems)*
+- **[ICLR 2027] ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
+Qingyun Zou, Bin Gao, **Wenju Zhao**, Weng-Fai Wong, Bingsheng He, and Tulika Mitra<br>
+*The International Conference on Learning Representations (Top Tier Conference in Machine Learning)* · [arXiv:2610.08444v1](https://arxiv.org/abs/2610.08444v1)
 - **[arXiv 2026] Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement**<br>
 Chunlin Tian, Mingjia Fan, Feng Yu, Qingyun Zou, **Wenju Zhao**, Weng-Fai Wong, and Bingsheng He<br>
 *arXiv preprint* · [arXiv:2611.32264v1](https://arxiv.org/abs/2611.32264v1)
-- **[arXiv 2026] ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**<br>
-Zou Qingyun, Bin Gao, **Wenju Zhao**, Weng-Fai Wong, Bingsheng He, and Tulika Mitra<br>
-*arXiv preprint* · [arXiv:2610.08444v1](https://arxiv.org/abs/2610.08444v1)
 - **[arXiv 2026] From Splats to Silicon: Rethinking Computational Efficiency of 3DGS**<br>
 Minnan Pei, Qiwei Dong, Yihan Zhou, Gang Li, Yuchen Zhu, **Wenju Zhao**, Zhongtian Long, Siting Wang, Peisong Wang, and Jian Cheng<br>
 *arXiv preprint* · [arXiv:2609.06157](https://arxiv.org/abs/2609.06157)
